@@ -1,3 +1,6 @@
 Prototipo básico - Conquista Chile
 Abrir: doble clic en index.html (o clic derecho > Open with Live Server en VS Code).
-Páginas: index, eventos, evento, inscripcion, resultados, perfil (Mi cuenta), nosotros, contacto + styles.css.
+Idiomas: selector ES / EN / DE / SV (se guarda en el navegador).
+Roles (simulados): login.html > "Entrar como usuario" o "Entrar como administrador".
+Admin: admin.html permite subir CSV de Welcu y Cronometraje Chile; los de Cronometraje se ven en Resultados.
+Importante: los datos quedan solo en el navegador. Para guardarlos de verdad y proteger el acceso se necesita un servidor/base de datos.

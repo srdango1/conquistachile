@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel de administración · Conquista Chile</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="aviso">Prototipo: se puede navegar; los formularios aún no guardan datos.</div>
+<header class="top"><div class="barra">
+<a class="logo" href="index.html">Conquista <span>Chile</span></a>
+<nav aria-label="Principal">
+<a href="index.html">Inicio</a>
+<a href="eventos.html">Eventos</a>
+<a href="inscripcion.html">Inscripción</a>
+<a href="resultados.html">Resultados</a>
+<a href="perfil.html">Mi cuenta</a>
+<a href="nosotros.html">Nosotros</a>
+<a href="contacto.html">Contacto</a>
+</nav>
+<select id="lang" aria-label="Idioma"><option value="es">Español</option><option value="en">English</option><option value="de">Deutsch</option><option value="sv">Svenska</option></select>
+<a class="idioma" id="acc" href="login.html">Ingresar</a>
+</div></header>
+<main>
+<div id="gate" class="nota" hidden>Esta sección es solo para administradores. <a href="login.html">Ingresar</a></div>
+<div id="panel" hidden>
+<h1>Panel de administración</h1>
+<div class="grid">
+<section class="card"><h3>Base de datos de Welcu</h3><p class="dato">Inscripciones del evento (archivo CSV)</p><input type="file" accept=".csv" id="f-welcu" aria-label="Welcu"><div id="p-welcu"></div></section>
+<section class="card"><h3>Base de datos de Cronometraje Chile</h3><p class="dato">Resultados y tiempos (archivo CSV)</p><input type="file" accept=".csv" id="f-crono" aria-label="Cronometraje Chile"><div id="p-crono"></div></section>
+</div></div>
+</main>
+<footer>Conquista Chile · Eventos deportivos sostenibles en la Región de Los Lagos<br>
+<a href="#">Bases generales</a><a href="#">Términos y condiciones</a><a href="#">Política de privacidad</a>
+<a href="https://www.instagram.com/conquistachile/">Instagram</a><a href="https://www.facebook.com/conquistachile/">Facebook</a></footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -56,3 +56,9 @@ footer{border-top:1px solid var(--linea);background:var(--papel);text-align:cent
 details{background:var(--papel);border:1px solid var(--linea);border-radius:8px;padding:.8rem 1rem;margin-bottom:.6rem}
 summary{font-weight:600;cursor:pointer}
 footer a{color:var(--suave);margin:0 .5rem}
+[hidden]{display:none!important}
+#lang{width:auto;padding:.3rem .5rem}
+.rol{background:var(--naranja);color:var(--ink);font-size:.78rem;font-weight:700;border-radius:4px;padding:.1rem .5rem}
+.scroll{overflow-x:auto;margin-top:.8rem}
+.scroll table{font-size:.9rem}
+.acciones{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}

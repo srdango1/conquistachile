@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="aviso">Prototipo básico: se puede navegar, pero los formularios y botones aún no funcionan.</div>
+<div class="aviso">Prototipo: se puede navegar; los formularios aún no guardan datos.</div>
 <header class="top"><div class="barra">
 <a class="logo" href="index.html">Conquista <span>Chile</span></a>
 <nav aria-label="Principal">
@@ -19,7 +19,8 @@
 <a href="nosotros.html">Nosotros</a>
 <a href="contacto.html" aria-current="page">Contacto</a>
 </nav>
-<span class="idioma"><b>ES</b> | EN</span>
+<select id="lang" aria-label="Idioma"><option value="es">Español</option><option value="en">English</option><option value="de">Deutsch</option><option value="sv">Svenska</option></select>
+<a class="idioma" id="acc" href="login.html">Ingresar</a>
 </div></header>
 <main>
 <h1>Contacto</h1>
@@ -37,5 +38,6 @@
 <footer>Conquista Chile · Eventos deportivos sostenibles en la Región de Los Lagos<br>
 <a href="#">Bases generales</a><a href="#">Términos y condiciones</a><a href="#">Política de privacidad</a>
 <a href="https://www.instagram.com/conquistachile/">Instagram</a><a href="https://www.facebook.com/conquistachile/">Facebook</a></footer>
+<script src="app.js"></script>
 </body>
 </html>
