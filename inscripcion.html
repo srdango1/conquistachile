@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inscripción · Conquista Chile</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="aviso">Prototipo básico: se puede navegar, pero los formularios y botones aún no funcionan.</div>
+<header class="top"><div class="barra">
+<a class="logo" href="index.html">Conquista <span>Chile</span></a>
+<nav aria-label="Principal">
+<a href="index.html">Inicio</a>
+<a href="eventos.html">Eventos</a>
+<a href="inscripcion.html" aria-current="page">Inscripción</a>
+<a href="resultados.html">Resultados</a>
+<a href="perfil.html">Mi cuenta</a>
+<a href="nosotros.html">Nosotros</a>
+<a href="contacto.html">Contacto</a>
+</nav>
+<span class="idioma"><b>ES</b> | EN</span>
+</div></header>
+<main>
+<h1>Inscripción</h1>
+<ol class="pasos"><li>Evento y categoría</li><li>Tus datos</li><li>Pack y pago</li></ol>
+<form class="card" onsubmit="return false">
+<label for="ev">Evento</label><select id="ev"><option>CVO 2027 · Clásico (77,6 km)</option><option>CVO 2027 · Light (78,5 km)</option><option>CVO 2027 · e-Bike y Gravel</option><option>Crono Escalada</option><option>CVO Kids 2027</option><option>Swim Run</option></select>
+<div class="fila"><div><label for="nom">Nombre</label><input id="nom" type="text"></div><div><label for="ape">Apellido</label><input id="ape" type="text"></div></div>
+<div class="fila"><div><label for="mail">Correo electrónico</label><input id="mail" type="email"></div><div><label for="pais">País</label><select id="pais"><option>Chile</option><option>Argentina</option><option>Otro</option></select></div></div>
+<label for="nac">Fecha de nacimiento</label><input id="nac" type="date">
+<label class="check"><input type="checkbox"> Inscribir también a un niño o niña en CVO Kids (Pack CVO: descuento automático)</label>
+<label class="check"><input type="checkbox"> Necesito apoyo de accesibilidad o participo en categoría inclusiva</label>
+<label for="pago">Medio de pago</label><select id="pago"><option>Tarjeta de crédito o débito</option><option>Transferencia</option><option>Pago internacional</option></select>
+<label class="check"><input type="checkbox"> Acepto las bases y el protocolo de seguridad</label>
+<button class="btn" type="button">Confirmar inscripción</button>
+</form>
+</main>
+<footer>Conquista Chile · Eventos deportivos sostenibles en la Región de Los Lagos<br>
+<a href="#">Bases generales</a><a href="#">Términos y condiciones</a><a href="#">Política de privacidad</a>
+<a href="https://www.instagram.com/conquistachile/">Instagram</a><a href="https://www.facebook.com/conquistachile/">Facebook</a></footer>
+</body>
+</html>
